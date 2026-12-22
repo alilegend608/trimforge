@@ -1,0 +1,22 @@
+# TrimForge 2.0.0 | Config maintained by zArthxz
+# Changes are loaded with /trim reload.
+
+gui:
+  title: "&8✦ &6&lTRIMFORGE &8✦"
+  fill-material: "GRAY_STAINED_GLASS_PANE"
+
+settings:
+  consume-items: true
+  play-sounds: true
+  require-permission: true
+
+messages:
+  prefix: "&8[&6TrimForge&8] &r"
+  no-permission: "&cYou don't have permission to do that."
+  players-only: "&cThis command can only be used in-game."
+  inventory-full: "&cYour inventory is full. Make some space first."
+  invalid-inputs: "&cAdd armor, a trim template and a trim material."
+  crafted: "&aTrim applied successfully!"
+  items-returned: "&aYour input items have been returned."
+  config-reloaded: "&aConfiguration reloaded successfully."
+  help: "&7Use &e/trim &7to open the workshop or &e/trim reload &7to reload settings."
