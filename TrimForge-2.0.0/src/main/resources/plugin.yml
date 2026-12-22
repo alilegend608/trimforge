@@ -1,20 +1,26 @@
 name: TrimForge
-version: 2.0.0
-main: com.example.testtrimgui.TrimForge
+version: 3.0.0
+main: dev.zarthxz.trimforge.TrimForge
 api-version: '1.21'
 author: zArthxz
 authors: [zArthxz]
-description: A premium armor trim workshop with a configurable GUI.
+description: A premium armor trim workshop - Powered By zArthxz
 website: ''
 commands:
   trim:
     description: Opens the TrimForge workshop or reloads its configuration.
-    usage: /trim [reload]
-    aliases: [test, trimforge]
+    usage: /trim [reload|help|version|open <player>]
+    aliases: [trimforge]
 permissions:
   trimforge.use:
     description: Allows opening the TrimForge workshop.
     default: true
   trimforge.admin:
     description: Allows reloading TrimForge configuration.
+    default: op
+  trimforge.reload:
+    description: Allows reloading TrimForge configuration.
+    default: op
+  trimforge.open.other:
+    description: Allows opening the TrimForge workshop for another player.
     default: op
